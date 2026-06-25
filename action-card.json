@@ -1,81 +1,96 @@
 {
-  "approval_marker": {
-    "approved_at": "2026-06-25T00:00:00Z",
-    "approved_by": "owner",
-    "approved_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
-    "draft_id": "Draft A2",
-    "status": "approved",
-    "target_community": "Indie Hackers"
+  "approval_payload": {
+    "community": "Indie Hackers",
+    "decision": "approve",
+    "draft_id": "A2"
   },
-  "blocked_reason": null,
-  "blockers": [],
-  "card_id": "action-card-draft-a2-indiehackers",
+  "blocked_reason": "Approval payload is incomplete for Draft A2.",
   "constraints": {
-    "approval_required_for_exact_text": true,
-    "autonomous_external_action_allowed": false,
-    "no_link": true,
-    "non_promotional": true,
-    "sole_next_action": true
+    "autonomous_posting_enabled": false,
+    "no_demo_url_initial_comment": true,
+    "no_link_initial_comment": true,
+    "no_new_research": true,
+    "no_product_cta": true,
+    "no_replacement_drafts": true,
+    "unknown_phase_defaults_to_phase_0": true
   },
-  "created_at": "2026-06-25T22:03:10.186481+00:00",
-  "draft_id": "Draft A2",
-  "exact_draft_text": "I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.",
-  "exact_draft_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
-  "learning_record": {
-    "approval_marker": {
-      "approved_at": "2026-06-25T00:00:00Z",
-      "approved_by": "owner",
-      "approved_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
-      "draft_id": "Draft A2",
-      "status": "approved",
-      "target_community": "Indie Hackers"
+  "created_at": "2026-06-25T22:12:06.601428+00:00",
+  "feedback_row": {
+    "approval_payload": {
+      "community": "Indie Hackers",
+      "decision": "approve",
+      "draft_id": "A2"
     },
-    "blocked_reason": null,
-    "draft_id": "Draft A2",
-    "final_text": "I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.",
-    "final_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
-    "language_decision": "revisit_after_posting",
-    "observed_proxy_signals": {
+    "blocked_reason": "Approval payload is incomplete for Draft A2.",
+    "decision_status": "blocked",
+    "missing_fields": [
+      "approved_text",
+      "approved_text_version",
+      "phase_state",
+      "phase_state.community",
+      "phase_state.persona",
+      "phase_state.phase",
+      "posting_persona",
+      "target_thread_url"
+    ],
+    "owner_rejection_reason": null,
+    "post_url": null,
+    "proxy_signals": {
       "ai_automation_pushback": [],
-      "demo_link_asks": 0,
-      "owner_decision": "pending",
-      "owner_reason": null,
-      "post_url": null,
-      "posted_at": null,
-      "repeated_language": [],
+      "asks_for_demo_link": 0,
+      "repeated_language": [
+        "signal first",
+        "read the room",
+        "approval-first",
+        "not another AI SDR"
+      ],
       "replies": 0,
+      "signups": "not_instrumented",
       "upvotes_or_likes": 0
     },
-    "phase_state": {
-      "community": "Indie Hackers",
-      "persona": "Founder/operator account",
-      "phase": 1,
-      "unknown_defaults_to_phase_0": false
-    },
-    "posting_outcome": "ready_to_post",
-    "recorded_at": "2026-06-25T22:03:10.186520+00:00",
-    "target_community": "Indie Hackers",
-    "target_thread": "https://www.indiehackers.com/post/example-zero-audience"
+    "recorded_at": "2026-06-25T22:12:06.601462+00:00"
   },
-  "norm_check": {
-    "checked_at": "2026-06-25T00:00:00Z",
-    "comments_open": true,
-    "notes": "No links, no CTA, relevant founder-to-founder observation.",
-    "obvious_norm_violation": false,
-    "relevant_to_thread": true,
-    "target_thread": "https://www.indiehackers.com/post/example-zero-audience"
+  "gate_id": "draft-a2-owner-decision-gate",
+  "missing_fields": [
+    "approved_text",
+    "approved_text_version",
+    "phase_state",
+    "phase_state.community",
+    "phase_state.persona",
+    "phase_state.phase",
+    "posting_persona",
+    "target_thread_url"
+  ],
+  "owner_action": "Provide the missing owner decision fields or reject A2 with a reason.",
+  "pending_owner_action": "approve_or_reject_A2",
+  "posting_instruction": "Use exact approved text only; zero links, zero demo URLs, zero product CTAs.",
+  "proxy_signals_to_monitor": {
+    "ai_automation_pushback": [],
+    "asks_for_demo_link": 0,
+    "repeated_language": [
+      "signal first",
+      "read the room",
+      "approval-first",
+      "not another AI SDR"
+    ],
+    "replies": 0,
+    "signups": "not_instrumented",
+    "upvotes_or_likes": 0
   },
-  "phase_state": {
+  "sole_pending_draft": {
     "community": "Indie Hackers",
-    "persona": "Founder/operator account",
-    "phase": 1,
-    "unknown_defaults_to_phase_0": false
+    "draft_id": "A2",
+    "text": "I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.",
+    "text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
+    "version": "A2-v1"
   },
-  "posting_instruction": "Owner may post Draft A2 exactly as approved on Indie Hackers; do not add links, CTAs, product mentions, or material edits.",
-  "posting_persona": "Founder/operator account",
-  "status": "ready_to_post",
-  "target_community": "Indie Hackers",
-  "target_surface": "indiehackers:general",
-  "target_thread": "https://www.indiehackers.com/post/example-zero-audience",
-  "why_this_is_the_safest_next_test": "Iteration 1 stalled with multiple approval-gated drafts. Draft A2 is one no-link, useful Indie Hackers comment that tests signal and judgment over more posts without a pitch."
+  "status": "blocked",
+  "target_thread_fit": {
+    "accepts_comments": false,
+    "checked_at": null,
+    "notes": null,
+    "reachable": false,
+    "relevant": false,
+    "target_thread_url": null
+  }
 }

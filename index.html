@@ -3,193 +3,211 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Draft A2 Approval-to-Post Path</title>
-  <meta name="description" content="Iteration 2 public artifact for the approval-gated no-link Indie Hackers Draft A2 action card." />
+  <title>Draft A2 Owner Decision Gate</title>
+  <meta name="description" content="Iteration 3 public artifact for the Draft A2 owner approval/rejection gate." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <main>
     <section class="hero">
-      <div class="eyebrow">Iteration 2 · First approved no-link GTM reply</div>
-      <h1>One exact Draft A2 action card, not five more options.</h1>
-      <p class="lede">This build narrows the loop to a single Indie Hackers pilot comment. It blocks until persona × community phase-state, exact owner approval, and the final norm check all pass.</p>
+      <div class="eyebrow">Iteration 3 · Owner decision gate</div>
+      <h1>Approve or reject Draft A2. Nothing else moves.</h1>
+      <p class="lede">The loop now stops expansion and renders one owner action for Indie Hackers: approve the exact no-link Draft A2 with Phase 1+ persona state, or reject it with a reason.</p>
       <div class="badges">
-        <span class="badge good">No links</span>
-        <span class="badge good">No product CTA</span>
-        <span class="badge blue">Exact approval hash</span>
-        <span class="badge">Phase-gated</span>
-        <span class="badge">Proxy feedback tracked</span>
+        <span class="badge amber">Current status: blocked</span>
+        <span class="badge">No new research</span>
+        <span class="badge">No replacement drafts</span>
+        <span class="badge good">No-link initial comment</span>
+        <span class="badge blue">Feedback row recorded</span>
       </div>
     </section>
 
-    <section class="grid">
-      <article class="card">
-        <h2>Deploy status</h2>
-        <p><strong>Action card:</strong> ready_to_post</p>
-        <p><strong>Draft:</strong> Draft A2</p>
-        <p><strong>Target:</strong> Indie Hackers</p>
-        <p><strong>Source branch:</strong> <code>loop/loop-cdf928f823-iter-2</code></p>
-      </article>
-      <article class="card">
-        <h2>Required gates</h2>
-        <p><strong>Persona:</strong> Founder/operator account</p>
-        <p><strong>Phase:</strong> 1</p>
-        <p><strong>Approval hash:</strong> <code>3437091c930d3f85…</code></p>
-        <p><strong>Comments open:</strong> true</p>
-      </article>
-      <article class="card">
-        <h2>Safety constraints</h2>
-        <p><strong>Sole next action:</strong> true</p>
-        <p><strong>No-link:</strong> true</p>
-        <p><strong>Autonomous posting:</strong> false</p>
-        <p><strong>Instruction:</strong> Owner may post Draft A2 exactly as approved on Indie Hackers; do not add links, CTAs, product mentions, or material edits.</p>
-      </article>
-    </section>
-
-    <section class="card" style="margin-top:18px">
-      <h2>Exact Draft A2 text</h2>
-      <div class="draft">I’d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I’d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it’s probably safe to say. If not, I’d keep observing.</div>
-      <p><strong>SHA-256:</strong> <code>3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde</code></p>
+    <section class="card callout">
+      <h2>Required owner action</h2>
+      <p><strong>Provide the missing owner decision fields or reject A2 with a reason.</strong></p>
+      <p>To approve, provide: <code>draft_id=A2</code>, <code>community=Indie Hackers</code>, target thread URL, exact text/version, posting persona/account, and Phase 1+ persona × community state. To reject, provide a rejection reason.</p>
     </section>
 
     <section class="grid" style="margin-top:18px">
       <article class="card">
-        <h2>Why this test</h2>
-        <p>Iteration 1 stalled with multiple approval-gated drafts. Draft A2 is one no-link, useful Indie Hackers comment that tests signal and judgment over more posts without a pitch.</p>
-        <p><a href="action-card.json">Download action-card.json</a></p>
+        <h2>Gate status</h2>
+        <p><strong>Status:</strong> blocked</p>
+        <p><strong>Pending action:</strong> approve_or_reject_A2</p>
+        <p><strong>Branch:</strong> <code>loop/loop-cdf928f823-iter-3</code></p>
+        <p><strong>Blocked reason:</strong> Approval payload is incomplete for Draft A2.</p>
       </article>
       <article class="card">
-        <h2>Proxy feedback placeholder</h2>
-        <p><strong>Owner decision:</strong> approved</p>
+        <h2>Missing fields</h2>
+        <ul class="compact"><li><code>approved_text</code></li><li><code>approved_text_version</code></li><li><code>phase_state</code></li><li><code>phase_state.community</code></li><li><code>phase_state.persona</code></li><li><code>phase_state.phase</code></li><li><code>posting_persona</code></li><li><code>target_thread_url</code></li></ul>
+      </article>
+      <article class="card">
+        <h2>Constraints</h2>
+        <p><strong>Autonomous posting:</strong> false</p>
+        <p><strong>No replacement drafts:</strong> true</p>
+        <p><strong>No demo URL initial comment:</strong> true</p>
+      </article>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Canonical Draft A2</h2>
+      <p><strong>Version:</strong> <code>A2-v1</code> · <strong>SHA-256:</strong> <code>3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde</code></p>
+      <div class="draft">I’d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I’d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it’s probably safe to say. If not, I’d keep observing.</div>
+    </section>
+
+    <section class="grid" style="margin-top:18px">
+      <article class="card">
+        <h2>Approval payload currently seen</h2>
+        <p><strong>Decision:</strong> approve</p>
+        <p><strong>Draft:</strong> A2</p>
+        <p><strong>Community:</strong> Indie Hackers</p>
+        <p><a href="owner-action.json">Download owner-action.json</a></p>
+      </article>
+      <article class="card">
+        <h2>Proxy signals to monitor</h2>
         <p><strong>Replies:</strong> 0</p>
         <p><strong>Upvotes/likes:</strong> 0</p>
-        <p><strong>Language decision:</strong> observe_longer</p>
+        <p><strong>Demo-link asks:</strong> 0</p>
+        <p><strong>Repeated language:</strong> signal first, read the room, approval-first, not another AI SDR</p>
         <p><a href="feedback-latest.json">Download feedback-latest.json</a></p>
       </article>
     </section>
 
     <section class="card" style="margin-top:18px">
-      <h2>Raw action card</h2>
+      <h2>Raw owner gate</h2>
       <pre><code>{
-  &quot;approval_marker&quot;: {
-    &quot;approved_at&quot;: &quot;2026-06-25T00:00:00Z&quot;,
-    &quot;approved_by&quot;: &quot;owner&quot;,
-    &quot;approved_text_sha256&quot;: &quot;3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde&quot;,
-    &quot;draft_id&quot;: &quot;Draft A2&quot;,
-    &quot;status&quot;: &quot;approved&quot;,
-    &quot;target_community&quot;: &quot;Indie Hackers&quot;
+  &quot;approval_payload&quot;: {
+    &quot;community&quot;: &quot;Indie Hackers&quot;,
+    &quot;decision&quot;: &quot;approve&quot;,
+    &quot;draft_id&quot;: &quot;A2&quot;
   },
-  &quot;blocked_reason&quot;: null,
-  &quot;blockers&quot;: [],
-  &quot;card_id&quot;: &quot;action-card-draft-a2-indiehackers&quot;,
+  &quot;blocked_reason&quot;: &quot;Approval payload is incomplete for Draft A2.&quot;,
   &quot;constraints&quot;: {
-    &quot;approval_required_for_exact_text&quot;: true,
-    &quot;autonomous_external_action_allowed&quot;: false,
-    &quot;no_link&quot;: true,
-    &quot;non_promotional&quot;: true,
-    &quot;sole_next_action&quot;: true
+    &quot;autonomous_posting_enabled&quot;: false,
+    &quot;no_demo_url_initial_comment&quot;: true,
+    &quot;no_link_initial_comment&quot;: true,
+    &quot;no_new_research&quot;: true,
+    &quot;no_product_cta&quot;: true,
+    &quot;no_replacement_drafts&quot;: true,
+    &quot;unknown_phase_defaults_to_phase_0&quot;: true
   },
-  &quot;created_at&quot;: &quot;2026-06-25T22:03:10.186481+00:00&quot;,
-  &quot;draft_id&quot;: &quot;Draft A2&quot;,
-  &quot;exact_draft_text&quot;: &quot;I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.&quot;,
-  &quot;exact_draft_text_sha256&quot;: &quot;3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde&quot;,
-  &quot;learning_record&quot;: {
-    &quot;approval_marker&quot;: {
-      &quot;approved_at&quot;: &quot;2026-06-25T00:00:00Z&quot;,
-      &quot;approved_by&quot;: &quot;owner&quot;,
-      &quot;approved_text_sha256&quot;: &quot;3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde&quot;,
-      &quot;draft_id&quot;: &quot;Draft A2&quot;,
-      &quot;status&quot;: &quot;approved&quot;,
-      &quot;target_community&quot;: &quot;Indie Hackers&quot;
+  &quot;created_at&quot;: &quot;2026-06-25T22:12:06.601428+00:00&quot;,
+  &quot;feedback_row&quot;: {
+    &quot;approval_payload&quot;: {
+      &quot;community&quot;: &quot;Indie Hackers&quot;,
+      &quot;decision&quot;: &quot;approve&quot;,
+      &quot;draft_id&quot;: &quot;A2&quot;
     },
-    &quot;blocked_reason&quot;: null,
-    &quot;draft_id&quot;: &quot;Draft A2&quot;,
-    &quot;final_text&quot;: &quot;I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.&quot;,
-    &quot;final_text_sha256&quot;: &quot;3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde&quot;,
-    &quot;language_decision&quot;: &quot;revisit_after_posting&quot;,
-    &quot;observed_proxy_signals&quot;: {
+    &quot;blocked_reason&quot;: &quot;Approval payload is incomplete for Draft A2.&quot;,
+    &quot;decision_status&quot;: &quot;blocked&quot;,
+    &quot;missing_fields&quot;: [
+      &quot;approved_text&quot;,
+      &quot;approved_text_version&quot;,
+      &quot;phase_state&quot;,
+      &quot;phase_state.community&quot;,
+      &quot;phase_state.persona&quot;,
+      &quot;phase_state.phase&quot;,
+      &quot;posting_persona&quot;,
+      &quot;target_thread_url&quot;
+    ],
+    &quot;owner_rejection_reason&quot;: null,
+    &quot;post_url&quot;: null,
+    &quot;proxy_signals&quot;: {
       &quot;ai_automation_pushback&quot;: [],
-      &quot;demo_link_asks&quot;: 0,
-      &quot;owner_decision&quot;: &quot;pending&quot;,
-      &quot;owner_reason&quot;: null,
-      &quot;post_url&quot;: null,
-      &quot;posted_at&quot;: null,
-      &quot;repeated_language&quot;: [],
+      &quot;asks_for_demo_link&quot;: 0,
+      &quot;repeated_language&quot;: [
+        &quot;signal first&quot;,
+        &quot;read the room&quot;,
+        &quot;approval-first&quot;,
+        &quot;not another AI SDR&quot;
+      ],
       &quot;replies&quot;: 0,
+      &quot;signups&quot;: &quot;not_instrumented&quot;,
       &quot;upvotes_or_likes&quot;: 0
     },
-    &quot;phase_state&quot;: {
-      &quot;community&quot;: &quot;Indie Hackers&quot;,
-      &quot;persona&quot;: &quot;Founder/operator account&quot;,
-      &quot;phase&quot;: 1,
-      &quot;unknown_defaults_to_phase_0&quot;: false
-    },
-    &quot;posting_outcome&quot;: &quot;ready_to_post&quot;,
-    &quot;recorded_at&quot;: &quot;2026-06-25T22:03:10.186520+00:00&quot;,
-    &quot;target_community&quot;: &quot;Indie Hackers&quot;,
-    &quot;target_thread&quot;: &quot;https://www.indiehackers.com/post/example-zero-audience&quot;
+    &quot;recorded_at&quot;: &quot;2026-06-25T22:12:06.601462+00:00&quot;
   },
-  &quot;norm_check&quot;: {
-    &quot;checked_at&quot;: &quot;2026-06-25T00:00:00Z&quot;,
-    &quot;comments_open&quot;: true,
-    &quot;notes&quot;: &quot;No links, no CTA, relevant founder-to-founder observation.&quot;,
-    &quot;obvious_norm_violation&quot;: false,
-    &quot;relevant_to_thread&quot;: true,
-    &quot;target_thread&quot;: &quot;https://www.indiehackers.com/post/example-zero-audience&quot;
+  &quot;gate_id&quot;: &quot;draft-a2-owner-decision-gate&quot;,
+  &quot;missing_fields&quot;: [
+    &quot;approved_text&quot;,
+    &quot;approved_text_version&quot;,
+    &quot;phase_state&quot;,
+    &quot;phase_state.community&quot;,
+    &quot;phase_state.persona&quot;,
+    &quot;phase_state.phase&quot;,
+    &quot;posting_persona&quot;,
+    &quot;target_thread_url&quot;
+  ],
+  &quot;owner_action&quot;: &quot;Provide the missing owner decision fields or reject A2 with a reason.&quot;,
+  &quot;pending_owner_action&quot;: &quot;approve_or_reject_A2&quot;,
+  &quot;posting_instruction&quot;: &quot;Use exact approved text only; zero links, zero demo URLs, zero product CTAs.&quot;,
+  &quot;proxy_signals_to_monitor&quot;: {
+    &quot;ai_automation_pushback&quot;: [],
+    &quot;asks_for_demo_link&quot;: 0,
+    &quot;repeated_language&quot;: [
+      &quot;signal first&quot;,
+      &quot;read the room&quot;,
+      &quot;approval-first&quot;,
+      &quot;not another AI SDR&quot;
+    ],
+    &quot;replies&quot;: 0,
+    &quot;signups&quot;: &quot;not_instrumented&quot;,
+    &quot;upvotes_or_likes&quot;: 0
   },
-  &quot;phase_state&quot;: {
+  &quot;sole_pending_draft&quot;: {
     &quot;community&quot;: &quot;Indie Hackers&quot;,
-    &quot;persona&quot;: &quot;Founder/operator account&quot;,
-    &quot;phase&quot;: 1,
-    &quot;unknown_defaults_to_phase_0&quot;: false
+    &quot;draft_id&quot;: &quot;A2&quot;,
+    &quot;text&quot;: &quot;I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.&quot;,
+    &quot;text_sha256&quot;: &quot;3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde&quot;,
+    &quot;version&quot;: &quot;A2-v1&quot;
   },
-  &quot;posting_instruction&quot;: &quot;Owner may post Draft A2 exactly as approved on Indie Hackers; do not add links, CTAs, product mentions, or material edits.&quot;,
-  &quot;posting_persona&quot;: &quot;Founder/operator account&quot;,
-  &quot;status&quot;: &quot;ready_to_post&quot;,
-  &quot;target_community&quot;: &quot;Indie Hackers&quot;,
-  &quot;target_surface&quot;: &quot;indiehackers:general&quot;,
-  &quot;target_thread&quot;: &quot;https://www.indiehackers.com/post/example-zero-audience&quot;,
-  &quot;why_this_is_the_safest_next_test&quot;: &quot;Iteration 1 stalled with multiple approval-gated drafts. Draft A2 is one no-link, useful Indie Hackers comment that tests signal and judgment over more posts without a pitch.&quot;
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;target_thread_fit&quot;: {
+    &quot;accepts_comments&quot;: false,
+    &quot;checked_at&quot;: null,
+    &quot;notes&quot;: null,
+    &quot;reachable&quot;: false,
+    &quot;relevant&quot;: false,
+    &quot;target_thread_url&quot;: null
+  }
 }</code></pre>
     </section>
 
     <section class="card" style="margin-top:18px">
-      <h2>Latest learning record</h2>
+      <h2>Latest feedback row</h2>
       <pre><code>{
-  &quot;approval_marker&quot;: {
-    &quot;approved_at&quot;: &quot;2026-06-25T00:00:00Z&quot;,
-    &quot;approved_by&quot;: &quot;owner&quot;,
-    &quot;approved_text_sha256&quot;: &quot;3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde&quot;,
-    &quot;draft_id&quot;: &quot;Draft A2&quot;,
-    &quot;status&quot;: &quot;approved&quot;,
-    &quot;target_community&quot;: &quot;Indie Hackers&quot;
+  &quot;approval_payload&quot;: {
+    &quot;community&quot;: &quot;Indie Hackers&quot;,
+    &quot;decision&quot;: &quot;approve&quot;,
+    &quot;draft_id&quot;: &quot;A2&quot;
   },
-  &quot;blocked_reason&quot;: null,
-  &quot;draft_id&quot;: &quot;Draft A2&quot;,
-  &quot;final_text&quot;: &quot;I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.&quot;,
-  &quot;final_text_sha256&quot;: &quot;3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde&quot;,
-  &quot;language_decision&quot;: &quot;observe_longer&quot;,
-  &quot;observed_proxy_signals&quot;: {
+  &quot;blocked_reason&quot;: &quot;Approval payload is incomplete for Draft A2.&quot;,
+  &quot;decision_status&quot;: &quot;blocked&quot;,
+  &quot;missing_fields&quot;: [
+    &quot;approved_text&quot;,
+    &quot;approved_text_version&quot;,
+    &quot;phase_state&quot;,
+    &quot;phase_state.community&quot;,
+    &quot;phase_state.persona&quot;,
+    &quot;phase_state.phase&quot;,
+    &quot;posting_persona&quot;,
+    &quot;target_thread_url&quot;
+  ],
+  &quot;owner_rejection_reason&quot;: null,
+  &quot;post_url&quot;: null,
+  &quot;proxy_signals&quot;: {
     &quot;ai_automation_pushback&quot;: [],
-    &quot;demo_link_asks&quot;: 0,
-    &quot;owner_decision&quot;: &quot;approved&quot;,
-    &quot;owner_reason&quot;: &quot;Low-risk no-link test&quot;,
-    &quot;post_url&quot;: null,
-    &quot;posted_at&quot;: null,
-    &quot;repeated_language&quot;: [],
+    &quot;asks_for_demo_link&quot;: 0,
+    &quot;repeated_language&quot;: [
+      &quot;signal first&quot;,
+      &quot;read the room&quot;,
+      &quot;approval-first&quot;,
+      &quot;not another AI SDR&quot;
+    ],
     &quot;replies&quot;: 0,
+    &quot;signups&quot;: &quot;not_instrumented&quot;,
     &quot;upvotes_or_likes&quot;: 0
   },
-  &quot;phase_state&quot;: {
-    &quot;community&quot;: &quot;Indie Hackers&quot;,
-    &quot;persona&quot;: &quot;Founder/operator account&quot;,
-    &quot;phase&quot;: 1,
-    &quot;unknown_defaults_to_phase_0&quot;: false
-  },
-  &quot;posting_outcome&quot;: &quot;posted&quot;,
-  &quot;recorded_at&quot;: &quot;2026-06-25T22:03:10.223101+00:00&quot;,
-  &quot;target_community&quot;: &quot;Indie Hackers&quot;,
-  &quot;target_thread&quot;: &quot;https://www.indiehackers.com/post/example-zero-audience&quot;
+  &quot;recorded_at&quot;: &quot;2026-06-25T22:12:06.601462+00:00&quot;
 }</code></pre>
     </section>
 

@@ -1,36 +1,35 @@
 {
-  "approval_marker": {
-    "approved_at": "2026-06-25T00:00:00Z",
-    "approved_by": "owner",
-    "approved_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
-    "draft_id": "Draft A2",
-    "status": "approved",
-    "target_community": "Indie Hackers"
+  "approval_payload": {
+    "community": "Indie Hackers",
+    "decision": "approve",
+    "draft_id": "A2"
   },
-  "blocked_reason": null,
-  "draft_id": "Draft A2",
-  "final_text": "I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.",
-  "final_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
-  "language_decision": "observe_longer",
-  "observed_proxy_signals": {
+  "blocked_reason": "Approval payload is incomplete for Draft A2.",
+  "decision_status": "blocked",
+  "missing_fields": [
+    "approved_text",
+    "approved_text_version",
+    "phase_state",
+    "phase_state.community",
+    "phase_state.persona",
+    "phase_state.phase",
+    "posting_persona",
+    "target_thread_url"
+  ],
+  "owner_rejection_reason": null,
+  "post_url": null,
+  "proxy_signals": {
     "ai_automation_pushback": [],
-    "demo_link_asks": 0,
-    "owner_decision": "approved",
-    "owner_reason": "Low-risk no-link test",
-    "post_url": null,
-    "posted_at": null,
-    "repeated_language": [],
+    "asks_for_demo_link": 0,
+    "repeated_language": [
+      "signal first",
+      "read the room",
+      "approval-first",
+      "not another AI SDR"
+    ],
     "replies": 0,
+    "signups": "not_instrumented",
     "upvotes_or_likes": 0
   },
-  "phase_state": {
-    "community": "Indie Hackers",
-    "persona": "Founder/operator account",
-    "phase": 1,
-    "unknown_defaults_to_phase_0": false
-  },
-  "posting_outcome": "posted",
-  "recorded_at": "2026-06-25T22:03:10.223101+00:00",
-  "target_community": "Indie Hackers",
-  "target_thread": "https://www.indiehackers.com/post/example-zero-audience"
+  "recorded_at": "2026-06-25T22:12:06.601462+00:00"
 }
