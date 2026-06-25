@@ -1,49 +1,81 @@
 {
-  "card_id": "card-535fee6e093c",
-  "community_norms": {
-    "risk_level": "low",
-    "risk_notes": [
-      "No explicit promotion/AI/account-standing constraint detected."
-    ],
-    "rules_checked": [
-      "Be constructive",
-      "No drive-by self promotion"
-    ],
-    "tone_expectation": "Founder-to-founder, concrete and humble."
+  "approval_marker": {
+    "approved_at": "2026-06-25T00:00:00Z",
+    "approved_by": "owner",
+    "approved_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
+    "draft_id": "Draft A2",
+    "status": "approved",
+    "target_community": "Indie Hackers"
   },
-  "confidence": {
-    "label": "high",
-    "score": 20.0
-  },
-  "created_at": "2026-06-25T21:52:47.610915+00:00",
-  "decision": "draft",
-  "detected_signal": "Founder stuck with marketing silence after MVP: audience language signals distribution, hard, help, ignored, marketing.",
-  "draft_response": "One practical way to approach finding distribution without spam: write down the exact signal you saw, the community rule that applies, and the smallest helpful reply you could make without mentioning a product. If the useful answer is not obvious, observing is the right call. In this case, I would treat distribution, hard, help as the thing to clarify before acting.",
-  "learning_log": {
-    "approval_outcome": "pending",
-    "community_norm": "Be constructive; No drive-by self promotion",
-    "decision": "draft",
-    "persona_language": "I built an MVP but marketing is hard. Direct pitches are ignored and I need help finding distribution without spam.",
-    "reusable_finding": "Founder stuck with marketing silence after MVP: audience language signals distribution, hard, help, ignored, marketing.",
-    "surface": "indiehackers:general"
-  },
-  "phase_gate": {
-    "approval_required": true,
+  "blocked_reason": null,
+  "blockers": [],
+  "card_id": "action-card-draft-a2-indiehackers",
+  "constraints": {
+    "approval_required_for_exact_text": true,
     "autonomous_external_action_allowed": false,
+    "no_link": true,
+    "non_promotional": true,
+    "sole_next_action": true
+  },
+  "created_at": "2026-06-25T22:03:10.186481+00:00",
+  "draft_id": "Draft A2",
+  "exact_draft_text": "I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.",
+  "exact_draft_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
+  "learning_record": {
+    "approval_marker": {
+      "approved_at": "2026-06-25T00:00:00Z",
+      "approved_by": "owner",
+      "approved_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
+      "draft_id": "Draft A2",
+      "status": "approved",
+      "target_community": "Indie Hackers"
+    },
+    "blocked_reason": null,
+    "draft_id": "Draft A2",
+    "final_text": "I\u2019d treat the first 100 users less like a posting-volume problem and more like a read-the-room problem. Before replying anywhere, I\u2019d write down: the repeated pain in the thread, the community norm that applies, and one useful answer I can give with no link attached. If the comment is still helpful without a link or pitch, it\u2019s probably safe to say. If not, I\u2019d keep observing.",
+    "final_text_sha256": "3437091c930d3f855eb94693b6c801cf8626f07c9301df62fc82d99bdd354cde",
+    "language_decision": "revisit_after_posting",
+    "observed_proxy_signals": {
+      "ai_automation_pushback": [],
+      "demo_link_asks": 0,
+      "owner_decision": "pending",
+      "owner_reason": null,
+      "post_url": null,
+      "posted_at": null,
+      "repeated_language": [],
+      "replies": 0,
+      "upvotes_or_likes": 0
+    },
+    "phase_state": {
+      "community": "Indie Hackers",
+      "persona": "Founder/operator account",
+      "phase": 1,
+      "unknown_defaults_to_phase_0": false
+    },
+    "posting_outcome": "ready_to_post",
+    "recorded_at": "2026-06-25T22:03:10.186520+00:00",
+    "target_community": "Indie Hackers",
+    "target_thread": "https://www.indiehackers.com/post/example-zero-audience"
+  },
+  "norm_check": {
+    "checked_at": "2026-06-25T00:00:00Z",
+    "comments_open": true,
+    "notes": "No links, no CTA, relevant founder-to-founder observation.",
+    "obvious_norm_violation": false,
+    "relevant_to_thread": true,
+    "target_thread": "https://www.indiehackers.com/post/example-zero-audience"
+  },
+  "phase_state": {
+    "community": "Indie Hackers",
+    "persona": "Founder/operator account",
     "phase": 1,
-    "phase_3_unlocked": false,
-    "reason": "v1 never posts autonomously; drafts require explicit owner approval."
+    "unknown_defaults_to_phase_0": false
   },
-  "recommended_surface": "indiehackers:general",
-  "skip_reason": null,
-  "source": {
-    "community": "general",
-    "id": "ih-zero-audience-001",
-    "inbound": true,
-    "platform": "indiehackers",
-    "source_id": "indiehackers",
-    "title": "Founder stuck with marketing silence after MVP",
-    "url": "https://www.indiehackers.com/post/example-zero-audience"
-  },
-  "why_it_matters": "It is an inbound clue from early technical founders; responding usefully can build trust without pitching."
+  "posting_instruction": "Owner may post Draft A2 exactly as approved on Indie Hackers; do not add links, CTAs, product mentions, or material edits.",
+  "posting_persona": "Founder/operator account",
+  "status": "ready_to_post",
+  "target_community": "Indie Hackers",
+  "target_surface": "indiehackers:general",
+  "target_thread": "https://www.indiehackers.com/post/example-zero-audience",
+  "why_this_is_the_safest_next_test": "Iteration 1 stalled with multiple approval-gated drafts. Draft A2 is one no-link, useful Indie Hackers comment that tests signal and judgment over more posts without a pitch."
 }
