@@ -1,0 +1,20 @@
+
+:root { color-scheme: light dark; --bg: #0f172a; --panel: #111827; --text: #e5e7eb; --muted: #9ca3af; --accent: #38bdf8; --ok: #86efac; --warn: #fde68a; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: radial-gradient(circle at top left, #1e3a8a 0, var(--bg) 36rem); color: var(--text); line-height: 1.55; }
+main { max-width: 1040px; margin: 0 auto; padding: 48px 20px 72px; }
+.hero { display: grid; gap: 18px; margin-bottom: 28px; }
+.eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .78rem; }
+h1 { font-size: clamp(2.2rem, 6vw, 4.8rem); line-height: .95; margin: 0; max-width: 900px; }
+.lede { font-size: 1.2rem; color: #d1d5db; max-width: 760px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.card { background: color-mix(in srgb, var(--panel) 88%, transparent); border: 1px solid rgba(255,255,255,.12); border-radius: 22px; padding: 22px; box-shadow: 0 18px 60px rgba(0,0,0,.24); }
+.card h2, .card h3 { margin-top: 0; }
+.badges { display: flex; flex-wrap: wrap; gap: 10px; }
+.badge { border: 1px solid rgba(255,255,255,.16); border-radius: 999px; padding: 6px 10px; color: #dbeafe; background: rgba(59,130,246,.12); font-size: .88rem; }
+.badge.ok { color: var(--ok); background: rgba(34,197,94,.12); }
+.badge.warn { color: var(--warn); background: rgba(245,158,11,.12); }
+pre { overflow: auto; background: #020617; border-radius: 16px; padding: 18px; border: 1px solid rgba(255,255,255,.1); }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: .9rem; }
+a { color: #7dd3fc; }
+footer { color: var(--muted); margin-top: 32px; }

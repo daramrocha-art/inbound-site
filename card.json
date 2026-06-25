@@ -1,0 +1,49 @@
+{
+  "card_id": "card-535fee6e093c",
+  "community_norms": {
+    "risk_level": "low",
+    "risk_notes": [
+      "No explicit promotion/AI/account-standing constraint detected."
+    ],
+    "rules_checked": [
+      "Be constructive",
+      "No drive-by self promotion"
+    ],
+    "tone_expectation": "Founder-to-founder, concrete and humble."
+  },
+  "confidence": {
+    "label": "high",
+    "score": 20.0
+  },
+  "created_at": "2026-06-25T21:52:47.610915+00:00",
+  "decision": "draft",
+  "detected_signal": "Founder stuck with marketing silence after MVP: audience language signals distribution, hard, help, ignored, marketing.",
+  "draft_response": "One practical way to approach finding distribution without spam: write down the exact signal you saw, the community rule that applies, and the smallest helpful reply you could make without mentioning a product. If the useful answer is not obvious, observing is the right call. In this case, I would treat distribution, hard, help as the thing to clarify before acting.",
+  "learning_log": {
+    "approval_outcome": "pending",
+    "community_norm": "Be constructive; No drive-by self promotion",
+    "decision": "draft",
+    "persona_language": "I built an MVP but marketing is hard. Direct pitches are ignored and I need help finding distribution without spam.",
+    "reusable_finding": "Founder stuck with marketing silence after MVP: audience language signals distribution, hard, help, ignored, marketing.",
+    "surface": "indiehackers:general"
+  },
+  "phase_gate": {
+    "approval_required": true,
+    "autonomous_external_action_allowed": false,
+    "phase": 1,
+    "phase_3_unlocked": false,
+    "reason": "v1 never posts autonomously; drafts require explicit owner approval."
+  },
+  "recommended_surface": "indiehackers:general",
+  "skip_reason": null,
+  "source": {
+    "community": "general",
+    "id": "ih-zero-audience-001",
+    "inbound": true,
+    "platform": "indiehackers",
+    "source_id": "indiehackers",
+    "title": "Founder stuck with marketing silence after MVP",
+    "url": "https://www.indiehackers.com/post/example-zero-audience"
+  },
+  "why_it_matters": "It is an inbound clue from early technical founders; responding usefully can build trust without pitching."
+}

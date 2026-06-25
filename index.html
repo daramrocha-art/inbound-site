@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inbound GTM Signal-to-Action Loop</title>
+  <meta name="description" content="A reputation-safe inbound GTM signal-to-action loop demo." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Reputation-safe GTM loop · Iteration 1</div>
+      <h1>Turn market signal into one safe action card.</h1>
+      <p class="lede">Inbound reads approved community signals, checks norms, recommends observe/draft/skip, and requires explicit approval before anything leaves the building.</p>
+      <div class="badges">
+        <span class="badge ok">No autonomous posting</span>
+        <span class="badge">Inbound-first</span>
+        <span class="badge">Community-norm checks</span>
+        <span class="badge warn">Approval-gated drafts</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Build summary</h2>
+        <p>Scaffolded a Python CLI/package for the inbound-first GTM Signal-to-Action loop, including deterministic card synthesis, community-norm/risk checks, phase/approval gating, JSON/JSONL outputs, examples, docs, and unit tests.</p>
+        <p><strong>Source branch:</strong> <code>loop/loop-cdf928f823-iter-1</code></p>
+        <p><strong>Deploy note:</strong> The private source repo exposes a local CLI/package, so this public Pages site publishes the built static demo artifact.</p>
+      </article>
+      <article class="card">
+        <h2>Latest decision</h2>
+        <p><strong>Decision:</strong> draft</p>
+        <p><strong>Surface:</strong> indiehackers:general</p>
+        <p><strong>Confidence:</strong> high (20.0)</p>
+        <p><strong>Approval required:</strong> true</p>
+      </article>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Signal-to-Action Card</h2>
+      <p><strong>Detected signal:</strong> Founder stuck with marketing silence after MVP: audience language signals distribution, hard, help, ignored, marketing.</p>
+      <p><strong>Why it matters:</strong> It is an inbound clue from early technical founders; responding usefully can build trust without pitching.</p>
+      <p><strong>Norm/risk:</strong> low — No explicit promotion/AI/account-standing constraint detected.</p>
+      <p><strong>Draft:</strong> One practical way to approach finding distribution without spam: write down the exact signal you saw, the community rule that applies, and the smallest helpful reply you could make without mentioning a product. If the useful answer is not obvious, observing is the right call. In this case, I would treat distribution, hard, help as the thing to clarify before acting.</p>
+      <p><a href="card.json">Download card JSON</a></p>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Raw artifact</h2>
+      <pre><code>{
+  &quot;card_id&quot;: &quot;card-535fee6e093c&quot;,
+  &quot;community_norms&quot;: {
+    &quot;risk_level&quot;: &quot;low&quot;,
+    &quot;risk_notes&quot;: [
+      &quot;No explicit promotion/AI/account-standing constraint detected.&quot;
+    ],
+    &quot;rules_checked&quot;: [
+      &quot;Be constructive&quot;,
+      &quot;No drive-by self promotion&quot;
+    ],
+    &quot;tone_expectation&quot;: &quot;Founder-to-founder, concrete and humble.&quot;
+  },
+  &quot;confidence&quot;: {
+    &quot;label&quot;: &quot;high&quot;,
+    &quot;score&quot;: 20.0
+  },
+  &quot;created_at&quot;: &quot;2026-06-25T21:52:47.610915+00:00&quot;,
+  &quot;decision&quot;: &quot;draft&quot;,
+  &quot;detected_signal&quot;: &quot;Founder stuck with marketing silence after MVP: audience language signals distribution, hard, help, ignored, marketing.&quot;,
+  &quot;draft_response&quot;: &quot;One practical way to approach finding distribution without spam: write down the exact signal you saw, the community rule that applies, and the smallest helpful reply you could make without mentioning a product. If the useful answer is not obvious, observing is the right call. In this case, I would treat distribution, hard, help as the thing to clarify before acting.&quot;,
+  &quot;learning_log&quot;: {
+    &quot;approval_outcome&quot;: &quot;pending&quot;,
+    &quot;community_norm&quot;: &quot;Be constructive; No drive-by self promotion&quot;,
+    &quot;decision&quot;: &quot;draft&quot;,
+    &quot;persona_language&quot;: &quot;I built an MVP but marketing is hard. Direct pitches are ignored and I need help finding distribution without spam.&quot;,
+    &quot;reusable_finding&quot;: &quot;Founder stuck with marketing silence after MVP: audience language signals distribution, hard, help, ignored, marketing.&quot;,
+    &quot;surface&quot;: &quot;indiehackers:general&quot;
+  },
+  &quot;phase_gate&quot;: {
+    &quot;approval_required&quot;: true,
+    &quot;autonomous_external_action_allowed&quot;: false,
+    &quot;phase&quot;: 1,
+    &quot;phase_3_unlocked&quot;: false,
+    &quot;reason&quot;: &quot;v1 never posts autonomously; drafts require explicit owner approval.&quot;
+  },
+  &quot;recommended_surface&quot;: &quot;indiehackers:general&quot;,
+  &quot;skip_reason&quot;: null,
+  &quot;source&quot;: {
+    &quot;community&quot;: &quot;general&quot;,
+    &quot;id&quot;: &quot;ih-zero-audience-001&quot;,
+    &quot;inbound&quot;: true,
+    &quot;platform&quot;: &quot;indiehackers&quot;,
+    &quot;source_id&quot;: &quot;indiehackers&quot;,
+    &quot;title&quot;: &quot;Founder stuck with marketing silence after MVP&quot;,
+    &quot;url&quot;: &quot;https://www.indiehackers.com/post/example-zero-audience&quot;
+  },
+  &quot;why_it_matters&quot;: &quot;It is an inbound clue from early technical founders; responding usefully can build trust without pitching.&quot;
+}</code></pre>
+    </section>
+
+    <footer>Published from the public companion repository; private source remains in daramrocha-art/inbound.</footer>
+  </main>
+</body>
+</html>
